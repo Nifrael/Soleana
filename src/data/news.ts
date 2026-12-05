@@ -1,6 +1,6 @@
 import type { ImageMetadata } from "astro";
 import type { NomIcone } from "../components/ui/Icone.astro";
-import jeannelleImage from "../assets/images/Jeannelle.jpg";
+import soinImage from "../assets/images/Soleana.jpg";
 import soinsImage from "../assets/images/Soins-Soleana.jpg";
 import { reservation, bonCadeau } from "./navigation.js";
 
@@ -29,25 +29,24 @@ export const newsData: Actualite[] = [
     visuel: {
       image: soinsImage,
       alt: "Bougies allumées, serviette roulée et diffuseur de parfum",
-      lieu: "À domicile • Perpignan et alentours",
+      lieu: "Le Soler",
     },
     boutons: [{ href: bonCadeau.href, texte: "Offrir", icone: "cadeau" }],
   },
   {
-    categorie: "Lieu partenaire d'exception",
-    icone: "boutique",
-    title: "Retrouvez L'Instant Soleana chez Jeannelle",
+    categorie: "Réservation en ligne",
+    icone: "calendrier",
+    title: "Réservez votre soin sur Planity",
     description:
-      "L'Instant Soleana vous propose ses prestations chez Jeannelle, à Millas. Une collaboration pensée pour vous accueillir dans un écrin authentique et apaisant.",
-    isNew: false,
+      "Choisissez votre prestation et le créneau qui vous convient, directement en ligne, à toute heure.",
+    isNew: true,
     visuel: {
-      image: jeannelleImage,
-      alt: "Devanture de l'espace Jeannelle à Millas",
-      lieu: "Espace Jeannelle • Millas",
+      image: soinImage,
+      alt: "Table de massage préparée dans la cabine de soin",
+      lieu: "Le Soler",
     },
     boutons: [
-      { href: reservation.href, texte: "Réservez", icone: "calendrier" },
-      { href: "/jeannelle/", texte: "Plus d'infos", icone: "oeil" },
+      { href: reservation.href, texte: "Réserver", icone: "calendrier" },
     ],
   },
 ];

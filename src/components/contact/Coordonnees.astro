@@ -5,7 +5,6 @@ import Telephone from "../ui/Telephone.astro";
 import { reservation } from "../../data/navigation.js";
 import {
   telephone,
-  jeannelle,
   zone,
   adresse,
   horaires,
@@ -18,7 +17,6 @@ const coordonnees: {
   lien?: string;
   telephone?: string;
   detail: string;
-  partenaire?: boolean;
 }[] = [
   {
     icone: "telephone",
@@ -49,7 +47,7 @@ const coordonnees: {
     <ul class="liste">
       {
         coordonnees.map((item) => (
-          <li class:list={["carte", { partenaire: item.partenaire }]}>
+          <li class="carte">
             <span class="pastille">
               <Icone nom={item.icone} />
             </span>
@@ -134,14 +132,6 @@ const coordonnees: {
     padding: 1rem 1.25rem;
     border-radius: 1.25rem;
     background-color: var(--tertiary-color);
-
-    &.partenaire {
-      background-color: var(--secondary-color);
-
-      .pastille {
-        background-color: var(--tertiary-color);
-      }
-    }
 
     p {
       margin: 0;

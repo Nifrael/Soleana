@@ -14,7 +14,7 @@ export const menuItems = [
 ];
 
 export const reservation = {
-  href: "https://www.sumupbookings.com/linstant-soleana",
+  href: "https://www.planity.com/linstant-soleana-66270-le-soler",
   text: "Réservez",
 };
 

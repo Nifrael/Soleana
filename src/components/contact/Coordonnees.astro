@@ -40,14 +40,6 @@ const coordonnees: {
     titre: horaires.jours,
     detail: `${horaires.heures}.`,
   },
-  {
-    icone: "boutique",
-    etiquette: "Lieu partenaire",
-    titre: "Espace Jeannelle — Millas",
-    lien: "/jeannelle/",
-    detail: jeannelle.horaires,
-    partenaire: true,
-  },
 ];
 ---
 
@@ -90,11 +82,11 @@ const coordonnees: {
     <h2>Réservez directement votre créneau</h2>
     <p>
       Choisissez votre prestation et la date qui vous convient sur la plateforme
-      SumUp Bookings.
+      Planity.
     </p>
     <BoutonPilule
       href={reservation.href}
-      texte="Réserver sur SumUp"
+      texte="Réserver sur Planity"
       icone="calendrier"
       clair
     />
